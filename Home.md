@@ -1,4 +1,4 @@
-Welcome to the waaw wiki!
+Welcome to the waaw ©$ØUND шiki!
 
 Links:
 
