@@ -4,6 +4,6 @@ The fundamental API for WebAudio Csound is CsoundObj. This allows developers to 
 
 For close integration with the Web Audio API, developers may employ the Csound engine nodes directly: CsoundNode (available wherever the AudioWorklet interface is present) and/or CsoundScriptProcessorNode. These objects can be accessed inside a CsoundObj object, or created directly (e.g. through the CsoundNodeFactory or CsoundScriptProcessorNodeFactory).
 
-A₽I ©LI (IRAKLI, кто знает тот поймёт, არა? იცით სვორჯიან ენათა ©B@RNიKи, enligt vinternationel? undervisar fritt!)
+A₽I ©LI (IRAKLI, кто знает тот поймёт, არა? იცით სვორჯიან ენათა ©B@RNიKи, enligt vinternationel? undervisar fritt'z!)
 
 https://barionleg.github.io/waaw/docs/index.html
