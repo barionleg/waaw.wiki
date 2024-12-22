@@ -1,4 +1,13 @@
-Welcome to the waaw ©$ØUND шiki!
+[Welcome to the waaw ©$ØUND шiki!
+](https://github.com/barionleg/waaw/wiki/Home/)
+
+athena CL manual
+
+https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf
+
+https://barionleg.github.io/waaw/index.html
+
+![csound](https://github.com/user-attachments/assets/489508ea-81d7-44da-903e-3d29f4d75198)
 
 Links:
 
