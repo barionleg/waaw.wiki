@@ -13,11 +13,22 @@ Links:
 
 [Canvas Csound: different notes on different coordinates](https://barionleg.github.io/waaw/canvas.html).
 
-[Virtual MIDI Keys:](https://barionleg.github.io/waaw/midi.html) 
+[Virtual MIDI Keys:](https://barionleg.github.io/waaw/midi.html):
+
+![image](https://github.com/user-attachments/assets/51523359-4a75-4f7a-8142-726bd03d3340)
+ 
 
 [Midi file Player](https://barionleg.github.io/waaw/midiplayer.html):
 
+![image](https://github.com/user-attachments/assets/08b4832e-3d04-4c36-8431-fa672ad0137b)
+
+
 [stria.csd file to play](https://github.com/barionleg/waaw/blob/master/stria.csd)
+
+![image](https://github.com/user-attachments/assets/ddb82b89-bce6-4384-be98-14e0a1262fb0)
+![image](https://github.com/user-attachments/assets/d9ffbbf6-d3c6-4f1c-945d-e66628ab1308)
+![image](https://github.com/user-attachments/assets/35b8a2e9-481b-45ea-bd67-105faaaf19db)
+
 
 [Csd Player](https://barionleg.github.io/waaw/csdplayer.html):
 
@@ -27,6 +38,11 @@ interesting proceses
 
 
 [Minimal](https://barionleg.github.io/waaw/minimal.html):
+
+based on wasm module
+
+![image](https://github.com/user-attachments/assets/920bc607-bfe9-4f82-80da-68081eec1272)
+
 
 [Randgen = Random Generator](https://barionleg.github.io/waaw/randgen.html):
 
