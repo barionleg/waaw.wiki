@@ -65,6 +65,23 @@ based on wasm module
 ![image](https://github.com/user-attachments/assets/b4e9f35b-7a43-4cd3-a699-165924a38c80)
 ![image](https://github.com/user-attachments/assets/cc74e07c-83c4-4aa1-8137-7a2d98937ee2)
 
+https://csound.com/docs/manual/sfload.html
+
+![image](https://github.com/user-attachments/assets/08973a6a-9a3a-4f9b-a9e5-1677ec683a57)
+
+
+Образец воспроизведения
+Операционные коды, реализующие воспроизведение и зацикливание сэмплов:
+
+https://csound.com/docs/manual/SiggenSample.html
+
+![image](https://github.com/user-attachments/assets/89966557-ba8e-4fd0-8464-62c0989f58cf)
+
+https://csound.com/docs/manual/index.html
+
+![image](https://github.com/user-attachments/assets/68e77379-9fc6-4f09-82d5-601090b81b85)
+
+
 
 [Step Sequencer:](https://barionleg.github.io/waaw/tabex.html)
 
