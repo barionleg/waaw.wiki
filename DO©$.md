@@ -1,5 +1,6 @@
 [DO©$](https://barionleg.github.io/waaw/docs/index.html) 
 
+![image](https://github.com/user-attachments/assets/8c802f9a-9b80-4384-a960-7f52142778f0)
 
 
 Образец воспроизведения
