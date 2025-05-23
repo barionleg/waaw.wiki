@@ -1,7 +1,9 @@
 [Welcome to the waaw ©$ØUND шiki!
 ](https://github.com/barionleg/waaw/wiki/Home/)
 
-athena CL manual
+https://github.com/barionleg/waaw/releases/tag/6.1
+
+[ATHEИA CL manual](https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf)
 
 https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf
 
