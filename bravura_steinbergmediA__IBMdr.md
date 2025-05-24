@@ -1,4 +1,4 @@
-[Welcome to the bravura_steinbergmediA__IBMdr wiki!
+[Welcome to the bravura_steinbærgmediA__IBMdr wiki!
 ](https://github.com/aibolem/bravura_steinbergmediA__IBMdr/wiki/Home)
 
 https://www.w3.org/2021/03/smufl14/
