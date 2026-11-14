@@ -1,5 +1,7 @@
-[Welcome to the waaw ©$ØUND шiki!
-](https://github.com/barionleg/waaw/wiki/Home/)
+[Welcome to the waaw ©$ØUND шiki!](https://github.com/barionleg/waaw/wiki/Home/)
+
+bapas waåw (wow) csound (sound or music of the sun, also 3 body relations, sometimes called "problems", "troubles")
+
 
 https://github.com/barionleg/waaw/releases/tag/6.1
 
